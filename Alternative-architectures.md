@@ -1,0 +1,17 @@
+I collect the results of some failed attempts at alternative network architectures here.
+
+The baseline is a 128x10 SE network with AZ-style policy head and WDL value head, trained for 200k steps on the CCRL dataset with the standard learning rate schedule and {policy,value}_weight = 1.
+
+
+
+- GCNet: Non-local Networks Meet Squeeze-Excitation Networks and Beyond https://arxiv.org/abs/1904.11492 https://github.com/Cyanogenoid/lczero-training/tree/gcnet
+
+The end result was basically the same (0.002 better policy loss, equal value loss). With the speed hit this incurs, this is not worth it.
+
+- Compact Generalized Non-local Network https://arxiv.org/abs/1810.13125 https://github.com/Cyanogenoid/lczero-training/tree/cgnl 
+
+This was significantly worse at 50k steps, so I stopped it.
+
+- Deformable ConvNets v2: More Deformable, Better Results https://arxiv.org/abs/1811.11168 https://github.com/Cyanogenoid/lczero-training/tree/dcn
+
+More deformable, more slow, worse results at 50k steps.
