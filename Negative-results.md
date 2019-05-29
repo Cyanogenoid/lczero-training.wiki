@@ -1,7 +1,7 @@
 I collect the results of some failed attempts at alternative network architectures here.
 
 The baseline is a 128x10 SE network with AZ-style policy head and WDL value head, trained for 200k steps on the CCRL dataset with the standard learning rate schedule and {policy,value}_weight = 1.
-
+For many of these, I may decide to stop them early when it is obvious that they will be worse (early results are usually a good indicator for final results).
 
 
 - GCNet: Non-local Networks Meet Squeeze-Excitation Networks and Beyond https://arxiv.org/abs/1904.11492 https://github.com/Cyanogenoid/lczero-training/tree/gcnet
