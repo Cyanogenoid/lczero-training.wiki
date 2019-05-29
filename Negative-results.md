@@ -17,7 +17,9 @@ This was significantly worse at 50k steps, so I stopped it.
 More deformable, more slow, worse results at 50k steps.
 
 - Instance Norm https://github.com/Cyanogenoid/lczero-training/tree/instance-norm
+
 It would be nice if we could get rid of Batch Renormalisation, which requires continuous manual tweaking throughout an RL training run. This is not the solution.
 
 - Layer Norm https://github.com/Cyanogenoid/lczero-training/tree/layer-norm
+
 This isn't it either.
