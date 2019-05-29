@@ -12,7 +12,7 @@ The end result was basically the same (0.002 better policy loss, equal value los
 
 This was significantly worse at 50k steps, so I stopped it.
 
-- Non-local Neural Networks https://arxiv.org/abs/1711.07971
+- Non-local Neural Networks https://arxiv.org/abs/1711.07971 https://github.com/Cyanogenoid/lczero-training/tree/nl
 
 This was basically equal to the baseline, presumably because its impact is hidden by a residual connection. Thus, not worth it since it only adds complexity for no gain.
 
