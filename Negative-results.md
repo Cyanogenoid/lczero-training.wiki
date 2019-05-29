@@ -12,6 +12,10 @@ The end result was basically the same (0.002 better policy loss, equal value los
 
 This was significantly worse at 50k steps, so I stopped it.
 
+- Non-local Neural Networks https://arxiv.org/abs/1711.07971
+
+This was basically equal to the baseline, presumably because its impact is hidden by a residual connection. Thus, not worth it since it only adds complexity for no gain.
+
 - Deformable ConvNets v2: More Deformable, Better Results https://arxiv.org/abs/1811.11168 https://github.com/Cyanogenoid/lczero-training/tree/dcn
 
 More deformable, more slow, worse results at 50k steps.
