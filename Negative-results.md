@@ -38,7 +38,7 @@ This uses the Inception-ResNet-v2-C block, which in the paper is applied on 8x8 
 
 - Spatially separable convolutions https://github.com/Cyanogenoid/lczero-training/tree/spatial-separable
 
-The inception block above basically decomposes a 3x3 convolution into a 3x1 and a 1x3 convolution to same computation, allowing more filters to be used.
+The inception block above basically decomposes a 3x3 convolution into a 3x1 and a 1x3 convolution to same computation, allowing more filters to be used. Using just this idea of spatial separable convs, results are worse than normal convs.
 
 - Expand filters when going deeper into the network. https://github.com/Cyanogenoid/lczero-training/tree/expand
 
