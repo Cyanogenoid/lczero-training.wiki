@@ -1,6 +1,6 @@
-## Self-scaling
+## Self-scaling https://github.com/Cyanogenoid/lczero-training/tree/selfscale2
 **Method**: The second convolution and the following batch norm in residual blocks have twice as many channels.
-Then, the first half of these is sigmoided and multiplied with the second half.
+Then, the first half of these channels is sigmoided and multiplied with the second half.
 
 This results in policy and value losses of a 128x10 net to be very close to a 160x10 net while being slightly faster (4800 nps vs 4400).
 The total benefit over a regular 128x10 is 0.02 better policy and 0.005 better value loss, but slower evaluation (1000 nps difference).
