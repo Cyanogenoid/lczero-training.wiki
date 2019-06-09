@@ -1,4 +1,4 @@
-## Self-scaling:
+## Self-scaling
 **Method**: The second convolution and the following batch norm in residual blocks have twice as many channels.
 Then, the first half of these is sigmoided and multiplied with the second half.
 
