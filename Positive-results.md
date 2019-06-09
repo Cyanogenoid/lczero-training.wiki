@@ -6,6 +6,6 @@ This results in policy and value losses of a 128x10 net to be very close to a 16
 The total benefit over a regular 128x10 is 0.02 better policy and 0.005 better value loss, but slower evaluation (1000 nps difference).
 Because convolutions scale quadratically with number of filters and multiplication is only linear, this costs less time relatively with a bigger 256x20 network, especially when the self-scaling adds a fixed number of filters, say 64.
  
-- not putting a sigmoid on one of them basically doesn't train
+- not putting a sigmoid on one of them goes horribly wrong
 - trying out only using a 1x1 conv for the sigmoid branch
-- 
+- sigmoid is better than tanh
