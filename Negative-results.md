@@ -54,3 +54,5 @@ Seems to be worse though.
 Tried mf = {192, 256, 384}. 3 blocks of mf/4, 4 blocks of mf/2, 3 blocks of mf filters.
 
 - Scale skip branch with sigmoided features from residual block branch.
+
+- Group Norm, 8 groups
