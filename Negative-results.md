@@ -49,3 +49,8 @@ A network with [64, 64, 64, 128, 128, 128, 128, 256, 256, 26] was better than th
 
 Inspired by MobileNet V2, an inverted bottleneck has higher channel counts in the residual block branch than in the skip branch. 128 conv -> 128 conv is replaced with 256 conv -> 64 conv, with 64 channels in the skip branch, which requires about the same amount of computation.
 Seems to be worse though.
+
+- Expanding filter size throughout network
+Tried mf = {192, 256, 384}. 3 blocks of mf/4, 4 blocks of mf/2, 3 blocks of mf filters.
+
+- Scale skip branch with sigmoided features from residual block branch.
