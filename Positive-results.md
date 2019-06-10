@@ -11,3 +11,5 @@ Because convolutions scale quadratically with number of filters and multiplicati
 - sigmoid is better than tanh
 - After the first conv-bn is better than after the second conv-bn in the residual blocks by another 0.01, bringing the total improvement to 0.03.
 - The network benefits even when this is applied after the SE (roughly the same as before the SE, but small additional benefit with doubled SE input size thus also slightly slower). This is a sign that SE and self-gating are orthogonal improvements.
+- Applying it on both convs is looking good.
+- Applying two gated convs *and* SEs is worse than the baseline.
