@@ -9,5 +9,5 @@ Because convolutions scale quadratically with number of filters and multiplicati
 - not putting a sigmoid on one of them goes horribly wrong. Same for (1 + a) * b 
 - trying out only using a 1x1 conv for the sigmoid branch, it's a bit faster and slightly worse results. Probably not worth saving this bit of compute.
 - sigmoid is better than tanh
-- After the first conv-bn is better than after the second conv-bn in the residual blocks.
+- After the first conv-bn is better than after the second conv-bn in the residual blocks by another 0.01, bringing the total improvement to 0.03.
 - The network benefits even when this is applied after the SE (roughly the same as before the SE, but small additional benefit with doubled SE input size thus also slightly slower). This is a sign that SE and self-gating are orthogonal improvements.
