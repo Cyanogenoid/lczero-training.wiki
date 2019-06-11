@@ -13,3 +13,6 @@ Because convolutions scale quadratically with number of filters and multiplicati
 - The network benefits even when this is applied after the SE (roughly the same as before the SE, but small additional benefit with doubled SE input size thus also slightly slower). This is a sign that SE and self-gating are orthogonal improvements.
 - Applying it on both convs is looking good.
 - Applying two gated convs *and* SEs is worse than the baseline.
+- Applying it before the BN, immediately after the conv, is better than post BN.
+- Even pre-BN, a * b and (1 + a) * (1 + b) is worse.
+- 
