@@ -15,4 +15,4 @@ Because convolutions scale quadratically with number of filters and multiplicati
 - Applying two gated convs *and* SEs is worse than the baseline.
 - Applying it before the BN, immediately after the conv, is better than post BN.
 - Even pre-BN, a * b and (1 + a) * (1 + b) is worse.
-- 
+- Including the bias in the conv again doesn't seem to benefit much
