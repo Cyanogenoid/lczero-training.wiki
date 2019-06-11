@@ -12,7 +12,7 @@ Because convolutions scale quadratically with number of filters and multiplicati
 - After the first conv-bn is better than after the second conv-bn in the residual blocks by another 0.01, bringing the total improvement to 0.03.
 - The network benefits even when this is applied after the SE (roughly the same as before the SE, but small additional benefit with doubled SE input size thus also slightly slower). This is a sign that SE and self-gating are orthogonal improvements.
 - Applying it on both convs is looking good.
-- Applying two gated convs *and* SEs is worse than the baseline.
-- Applying it before the BN, immediately after the conv, is better than post BN.
+- Applying two gated convs *and* SEs is worse than the baseline. SE doesn't like to be twice it seems, unlike self-scaling.
+- Applying it before the BN, immediately after the conv, is better than post BN. It's about a 0.005 improvement for the version with one self-scale. Pre-BN can no longer have the BN be folded into the conv for inference. This means that pre-BN is faster at training (fewer channels to normalise over) but slower at testing (BN weights are folded into conv, so zero cost).
 - Even pre-BN, a * b and (1 + a) * (1 + b) is worse.
-- Including the bias in the conv again doesn't seem to benefit much
+- Including the bias in the conv again for pre-bn doesn't seem to benefit much.
