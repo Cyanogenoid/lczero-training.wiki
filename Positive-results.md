@@ -16,3 +16,5 @@ Because convolutions scale quadratically with number of filters and multiplicati
 - Applying it before the BN, immediately after the conv, is better than post BN. It's about a 0.005 improvement for the version with one self-scale. Pre-BN can no longer have the BN be folded into the conv for inference. This means that pre-BN is faster at training (fewer channels to normalise over) but slower at testing (BN weights are folded into conv, so zero cost).
 - Even pre-BN, a * b and (1 + a) * (1 + b) is worse.
 - Including the bias in the conv again for pre-bn doesn't seem to benefit much.
+- Swish activation gains very little (0.002 maybe) over ReLU. It's important to not apply Swish in the skip path, only within the residual blocks, to get any decent results.
+- Some sort of hybrid between Swish and self-scaling doesn't work well. To be precise, (a + b).sigmoid() * b and a.sigmoid * (a + b).
