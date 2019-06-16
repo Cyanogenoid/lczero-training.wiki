@@ -18,3 +18,4 @@ Because convolutions scale quadratically with number of filters and multiplicati
 - Including the bias in the conv again for pre-bn doesn't seem to benefit much.
 - Swish activation gains very little (0.002 maybe) over ReLU. It's important to not apply Swish in the skip path, only within the residual blocks, to get any decent results.
 - Some sort of hybrid between Swish and self-scaling doesn't work well. To be precise, (a + b).sigmoid() * b and a.sigmoid * (a + b).
+- ELU to replace ReLU is looking promising. Since ReLU can't be fused into convs anyway when self-scaling is used, this could just be a free improvement.
